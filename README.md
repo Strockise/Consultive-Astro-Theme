@@ -2,6 +2,9 @@
 
 A business consulting theme built with Astro, with blog posts and case studies managed in Strapi.
 
+- **Live demo:** https://consultive-astro-theme.vercel.app
+- **Repository:** https://github.com/Strockise/Consultive-Astro-Theme
+
 | Folder | What it is |
 | --- | --- |
 | [`Astro/`](Astro/README.md) | The website (Astro 7). Builds on its own from a content snapshot, or reads Strapi live. |
