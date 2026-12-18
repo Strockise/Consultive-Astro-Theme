@@ -1,0 +1,77 @@
+---
+/** Case study header (project name, facts grid), banner, content and image gallery. */
+import { srcset, type CaseStudy, type StrapiImage } from '../../lib/strapi';
+import { renderBlocks } from '../../lib/blocks';
+
+interface Props {
+  study: CaseStudy;
+}
+
+const { study } = Astro.props;
+const banner = study.bannerImage;
+const bannerSet = srcset(banner);
+const overview = renderBlocks(study.overview);
+const conclusion = renderBlocks(study.conclusion);
+const gallery = study.galleryImages ?? [];
+const facts = [
+  ['Years', study.year],
+  ['Category', study.category],
+  ['Client', study.client],
+  ['Location', study.location],
+];
+// The design shows the first gallery image on its own, then the whole gallery.
+const lists: { item: string; images: StrapiImage[] }[] = [
+  { item: 'case-study-cms-item-copy', images: gallery.slice(0, 1) },
+  { item: 'case-study-cms-item-copy-copy', images: gallery },
+];
+const gallerySizes = '(max-width: 767px) 100vw, (max-width: 991px) 727px, 939px';
+---
+
+<section class="case-study-details-section">
+  <div class="section-details-gap">
+    <div class="w-layout-blockcontainer container-default w-container">
+      <div class="case-study-details-wrapper">
+        <div class="case-study-top-wrapper">
+          <div class="section-header-block">
+            <h1 class="case-study-details-header">{study.projectName}</h1>
+          </div>
+          <div class="case-study-content-grid">
+            {facts.map(([label, value]) => (
+              <div class="case-study-content-wrap">
+                <div class="body-text-sm text-color-gray">{label}</div>
+                <div class:list={['body-text-base', { 'w-dyn-bind-empty': !value }]}>{value}</div>
+              </div>
+            ))}
+          </div>
+          <div class="case-study-details-image-block">{banner && <img src={banner.url} loading="lazy" alt={banner.alternativeText || 'Case Study Details Image'} sizes={bannerSet ? '100vw' : undefined} srcset={bannerSet} class="case-study-details-image image-hover-scale">}</div>
+        </div>
+        <div class="case-study-details-content-wrapper">
+          <div class="case-study-detail-block">
+            <div scroll-int="Text" class:list={['case-study-details w-richtext', { 'w-dyn-bind-empty': !overview }]} set:html={overview} />
+          </div>
+          <div scroll-int="Text" class="case-study-multi-image-wrapper">
+            {lists.map(({ item, images }) => (
+              <div class="case-study-cms-list-wrapper w-dyn-list">
+                {images.length > 0 && (
+                  <div role="list" class="case-study-cms-list-two w-dyn-items">
+                    {images.map((image) => {
+                      const set = srcset(image);
+                      return (
+                        <div role="listitem" class={`${item} w-dyn-item`}>
+                          <div class="case-study-multy-image-block"><img src={image.url} loading="lazy" alt={image.alternativeText || 'Case Study Multi Image'} sizes={set ? gallerySizes : undefined} srcset={set} class="case-study-multi-image"></div>
+                        </div>
+                      );
+                    })}
+                  </div>
+                )}
+              </div>
+            ))}
+          </div>
+          <div class="case-study-detail-block">
+            <div scroll-int="Text" class:list={['case-study-details w-richtext', { 'w-dyn-bind-empty': !conclusion }]} set:html={conclusion} />
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

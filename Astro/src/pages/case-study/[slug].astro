@@ -1,0 +1,21 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import CaseStudyDetails from '../../components/cms/CaseStudyDetails.astro';
+import DiscoverSection from '../../components/cms/DiscoverSection.astro';
+import { pageIds, site } from '../../config/site';
+import { getCaseStudies, type CaseStudy } from '../../lib/strapi';
+import { blocksToText } from '../../lib/blocks';
+
+export async function getStaticPaths() {
+  const studies = await getCaseStudies();
+  return studies.map((study) => ({ params: { slug: study.slug }, props: { study } }));
+}
+
+const { study } = Astro.props as { study: CaseStudy };
+const description = blocksToText(study.overview) || site.description;
+---
+
+<BaseLayout title={study.title} description={description} image={study.bannerImage?.url} ogType="article" pageId={pageIds.caseStudy} footer="secondary">
+  <CaseStudyDetails study={study} />
+  <DiscoverSection title="Read more here" />
+</BaseLayout>

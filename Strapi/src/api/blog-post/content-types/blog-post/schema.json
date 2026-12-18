@@ -1,0 +1,25 @@
+{
+  "kind": "collectionType",
+  "collectionName": "blog_posts",
+  "info": {
+    "singularName": "blog-post",
+    "pluralName": "blog-posts",
+    "displayName": "Blog Post",
+    "description": "Articles for the blog page, the home page news section and /blog-post/[slug]."
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "title": { "type": "string", "required": true },
+    "slug": { "type": "uid", "targetField": "title", "required": true },
+    "publishedDate": { "type": "date", "required": true },
+    "readTime": { "type": "string" },
+    "author": { "type": "relation", "relation": "manyToOne", "target": "api::author.author", "inversedBy": "blogPosts" },
+    "thumbnailImage": { "type": "media", "multiple": false, "allowedTypes": ["images"] },
+    "bannerImage": { "type": "media", "multiple": false, "allowedTypes": ["images"] },
+    "content": { "type": "blocks" },
+    "galleryImages": { "type": "media", "multiple": true, "allowedTypes": ["images"] },
+    "closingContent": { "type": "blocks" }
+  }
+}

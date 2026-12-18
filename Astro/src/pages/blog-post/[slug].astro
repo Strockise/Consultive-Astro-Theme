@@ -1,0 +1,39 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import BlogDetails from '../../components/cms/BlogDetails.astro';
+import BlogSection from '../../components/cms/BlogSection.astro';
+import { pageIds, site } from '../../config/site';
+import { getBlogPosts, type BlogPost } from '../../lib/strapi';
+import { blocksToText } from '../../lib/blocks';
+
+export async function getStaticPaths() {
+  const posts = await getBlogPosts();
+  return posts.map((post) => ({ params: { slug: post.slug }, props: { post } }));
+}
+
+const { post } = Astro.props as { post: BlogPost };
+const description = blocksToText(post.content) || site.description;
+const image = post.bannerImage?.url ?? post.thumbnailImage?.url;
+---
+
+<BaseLayout
+  title={post.title}
+  rawTitle
+  description={description}
+  image={image}
+  ogType="article"
+  pageId={pageIds.blogPost}
+  footer="secondary"
+  footerInMain
+  jsonLd={{
+    '@context': 'https://schema.org',
+    '@type': 'BlogPosting',
+    headline: post.title,
+    datePublished: post.publishedDate,
+    author: post.author ? { '@type': 'Person', name: post.author.name } : undefined,
+    image: image && Astro.site ? new URL(image, Astro.site).href : image,
+  }}
+>
+  <BlogDetails post={post} />
+  <BlogSection />
+</BaseLayout>

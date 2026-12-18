@@ -1,0 +1,65 @@
+---
+/** Blog post header (read time, date, title, author), banner and content. */
+import { formatDate, srcset, type BlogPost } from '../../lib/strapi';
+import { renderBlocks } from '../../lib/blocks';
+
+interface Props {
+  post: BlogPost;
+}
+
+const { post } = Astro.props;
+const banner = post.bannerImage;
+const bannerSet = srcset(banner);
+const content = renderBlocks(post.content);
+const closing = renderBlocks(post.closingContent);
+const gallery = post.galleryImages ?? [];
+---
+
+<section class="blog-details-section">
+  <div class="section-details-gap">
+    <div class="w-layout-blockcontainer container-default w-container">
+      <div class="blog-details-wrapper">
+        <div class="blog-details-top-wrapper">
+          <div class="blog-details-header-block">
+            <div class="blog-detail-title-blok">
+              <div class:list={['body-text-sm text-color-black', { 'w-dyn-bind-empty': !post.readTime }]}>{post.readTime}</div>
+              <div class="blog-detail-title-line"></div>
+              <div class="body-text-sm text-color-black">{formatDate(post.publishedDate)}</div>
+            </div>
+            <div class="section-header-block">
+              <h1 class="heading-style-h1">{post.title}</h1>
+            </div>
+            <div class="blog-details-avatar-block">
+              <div class="avatar-image-block">{post.author?.avatar && <img src={post.author.avatar.url} loading="lazy" alt={post.author.avatar.alternativeText || 'Avatar Image'} class="avatar-image">}
+                <div class:list={['body-text-large text-color-black', { 'w-dyn-bind-empty': !post.author?.name }]}>{post.author?.name}</div>
+              </div>
+            </div>
+          </div>
+          <div class="blog-details-image-block">{banner && <img src={banner.url} loading="lazy" alt={banner.alternativeText || 'Blog Details Image'} sizes={bannerSet ? '100vw' : undefined} srcset={bannerSet} class="blog-details-image">}</div>
+        </div>
+        <div class="blog-details-content-wrapper">
+          <div class="blog-details-content-block">
+            <div scroll-int="Text" class:list={['blog-details-content w-richtext', { 'w-dyn-bind-empty': !content }]} set:html={content} />
+            <div class="blog-multi-image-block">
+              <div class="blog-details-collection-list-wrapper w-dyn-list">
+                {gallery.length > 0 && (
+                  <div scroll-int="Text" role="list" class="blog-detail-collection-list w-dyn-items">
+                    {gallery.map((image) => {
+                      const set = srcset(image);
+                      return (
+                        <div role="listitem" class="w-dyn-item">
+                          <div class="blog-multi-image-wrap"><img src={image.url} loading="lazy" alt={image.alternativeText || 'Blog Multi image'} sizes={set ? '(max-width: 767px) 100vw, (max-width: 991px) 727px, 939px' : undefined} srcset={set} class="blog-multi-image"></div>
+                        </div>
+                      );
+                    })}
+                  </div>
+                )}
+              </div>
+            </div>
+            <div scroll-int="Text" class:list={['blog-details-content w-richtext', { 'w-dyn-bind-empty': !closing }]} set:html={closing} />
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

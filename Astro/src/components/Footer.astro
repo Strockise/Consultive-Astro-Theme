@@ -1,0 +1,97 @@
+---
+import { mainNav, isCurrent, site } from '../config/site';
+import { getDetailLinks } from '../lib/strapi';
+
+interface Props {
+  /** "primary" shows the large footer image block; "secondary" is the compact variant used on inner pages. */
+  variant?: 'primary' | 'secondary';
+}
+
+const { variant = 'primary' } = Astro.props;
+const v = variant === 'secondary' ? 'w-variant-3259d8f7-e7e6-d6e3-8057-22027eb76624' : undefined;
+const path = Astro.url.pathname;
+const current = (href: string) => isCurrent(path, href);
+const details = await getDetailLinks();
+
+const innerPages = [
+  { label: 'Case Study', href: '/case-study' },
+  { label: 'Case Study Details', href: details.caseStudy },
+  { label: 'Blog  Details', href: details.blog },
+];
+const utilityPages = [
+  { label: 'Not Found', href: '/404' },
+  { label: 'Privacy Policy ', href: '/privacy-policy' },
+  { label: 'Terms & Conditions', href: '/terms-and-conditions' },
+];
+const link = (href: string, base: string) => ({
+  href,
+  'aria-current': current(href) ? ('page' as const) : undefined,
+  class: [base, current(href) && 'w--current'].filter(Boolean).join(' '),
+});
+---
+
+<section data-wf--footer--variant={`footer-${variant}`} class="footer-section">
+  <div class:list={['footer-gap', v]}>
+    <div class="w-layout-blockcontainer container-default w-container">
+      <div class:list={['footer-wrapper', v]}>
+        <div class:list={['footer-brand-name-block is-none', v]}>
+          <div class="footer-email-header-block">
+            <div class="footer-email-header">{site.email}</div>
+          </div>
+          <div class="footer-image-block"><img sizes="(max-width: 479px) 92vw, (max-width: 767px) 95vw, (max-width: 991px) 96vw, (max-width: 1439px) 97vw, 1342px" srcset="/images/6b91237a2b3c5ad7dbd47b6c37eb02ec_Footer-Image-p-500.webp 500w, /images/6b91237a2b3c5ad7dbd47b6c37eb02ec_Footer-Image-p-800.webp 800w, /images/6b91237a2b3c5ad7dbd47b6c37eb02ec_Footer-Image-p-1080.webp 1080w, /images/6b91237a2b3c5ad7dbd47b6c37eb02ec_Footer-Image-p-1600.webp 1600w, /images/6b91237a2b3c5ad7dbd47b6c37eb02ec_Footer-Image-p-2000.webp 2000w, /images/Footer-Image.webp 2720w" alt="Footer Image" src="/images/Footer-Image.webp" loading="lazy" class="footer-image image-hover-scale"></div>
+        </div>
+        <div class="footer-top-wrapper">
+          <div class="footer-summary-block">
+            <p class="body-text-base">Helping businesses unlock their full potential through strategic consulting, innovative solutions, and data-driven decision-making tailored for long-term growth.</p>
+          </div>
+          <div class="footer-link-wrapper">
+            <div class="footer-link-block">
+              <div class="footer-link-title">Main pages</div>
+              <div class="footer-link-wrap">
+                {mainNav.map((item) => <a {...link(item.href, 'footer-link')}>{item.label}</a>)}
+              </div>
+            </div>
+            <div class="footer-link-block">
+              <div class="footer-link-title">Inner pages</div>
+              <div class="footer-link-wrap">
+                {innerPages.map((item) => <a {...link(item.href, 'footer-link')}>{item.label}</a>)}
+              </div>
+            </div>
+            <div class="footer-link-block">
+              <div class="footer-link-title">Utility page</div>
+              <div class="footer-link-wrap">
+                {utilityPages.map((item) => <a {...link(item.href, 'footer-link')}>{item.label}</a>)}
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom-block">
+          <div class="footer-bottom-left">
+            <div class="footer-form-wrapper">
+              <div class="footer-form-block w-form">
+                <form name="email-form" data-name="Email Form" method="get" class="footer-form">
+                  <div class="form-text-field-block"><input class="footer-form-text-field w-input" maxlength="256" name="Name" data-name="Name" aria-label="Your name" placeholder="Your name " type="text" required=""><input class="footer-form-text-field w-input" maxlength="256" name="email" data-name="Email" aria-label="Your email" placeholder="Enter your email" type="email" required=""></div><input type="submit" data-wait="Please wait..." class="footer-form-button w-button" value="Subscribe">
+                </form>
+                <div class="w-form-done">
+                  <div>Thank you! Your submission has been received!</div>
+                </div>
+                <div class="w-form-fail">
+                  <div>Oops! Something went wrong while submitting the form.</div>
+                </div>
+              </div>
+            </div>
+            <div class="footer-copy-right-block">
+              <div class="footer-copy-right-text">©2025 Consultive</div>
+              <div class="footerr-copyright-line"></div>
+              <div class="footer-copy-right-text">Designed By </div>
+              <a href="https://zaindesignstudio.com/" class="footer-studio-link">Zain&#x27;s Studio</a>
+            </div>
+          </div>
+          <a {...link('/', 'footer-brand-name-block w-inline-block')}>
+            <div class="footer-brand-name">Consultive</div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

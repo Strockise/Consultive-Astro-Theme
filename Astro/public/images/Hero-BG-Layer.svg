@@ -1,0 +1,64 @@
+<svg width="1440" height="420" viewBox="0 0 1440 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+<mask id="mask0_2038_2031" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="-103" y="-366" width="1632" height="1632">
+<circle cx="712.917" cy="450.001" r="815.274" fill="url(#paint0_radial_2038_2031)"/>
+</mask>
+<g mask="url(#mask0_2038_2031)">
+<line x1="-19" y1="106.662" x2="1444.83" y2="106.662" stroke="black" stroke-opacity="0.1" stroke-width="0.508276"/>
+<line x1="-19" y1="221.024" x2="1444.83" y2="221.024" stroke="black" stroke-opacity="0.1" stroke-width="0.508276"/>
+<line x1="-19" y1="335.386" x2="1444.83" y2="335.386" stroke="black" stroke-opacity="0.1" stroke-width="0.508276"/>
+<line x1="93.3485" y1="907.45" x2="93.3486" y2="-556.384" stroke="black" stroke-opacity="0.1" stroke-width="0.508276"/>
+<line x1="205.951" y1="907.45" x2="205.951" y2="-556.384" stroke="black" stroke-opacity="0.1" stroke-width="0.508276"/>
+<line x1="318.554" y1="907.45" x2="318.554" y2="-556.384" stroke="black" stroke-opacity="0.1" stroke-width="0.508276"/>
+<line x1="431.156" y1="907.45" x2="431.156" y2="-556.384" stroke="black" stroke-opacity="0.1" stroke-width="0.508276"/>
+<line x1="543.759" y1="907.45" x2="543.759" y2="-556.384" stroke="black" stroke-opacity="0.1" stroke-width="0.508276"/>
+<line x1="656.362" y1="907.45" x2="656.362" y2="-556.384" stroke="black" stroke-opacity="0.1" stroke-width="0.508276"/>
+<line x1="768.964" y1="907.45" x2="768.964" y2="-556.384" stroke="black" stroke-opacity="0.1" stroke-width="0.508276"/>
+<line x1="881.567" y1="907.45" x2="881.567" y2="-556.384" stroke="black" stroke-opacity="0.1" stroke-width="0.508276"/>
+<line x1="994.17" y1="907.45" x2="994.17" y2="-556.384" stroke="black" stroke-opacity="0.1" stroke-width="0.508276"/>
+<line x1="1106.77" y1="907.45" x2="1106.77" y2="-556.384" stroke="black" stroke-opacity="0.1" stroke-width="0.508276"/>
+<line x1="1219.38" y1="907.45" x2="1219.38" y2="-556.384" stroke="black" stroke-opacity="0.1" stroke-width="0.508276"/>
+<line x1="1331.98" y1="907.45" x2="1331.98" y2="-556.384" stroke="black" stroke-opacity="0.1" stroke-width="0.508276"/>
+<path d="M206.166 152.659L206.166 177.056" stroke="url(#paint1_linear_2038_2031)" stroke-width="1.01655"/>
+<path d="M218.365 164.858L193.967 164.858" stroke="url(#paint2_linear_2038_2031)" stroke-width="1.01655"/>
+<g opacity="0.47">
+<rect x="544.17" y="106.407" width="111.821" height="114.87" fill="black" fill-opacity="0.07"/>
+<rect x="544.424" y="106.662" width="111.312" height="114.362" stroke="black" stroke-opacity="0.1" stroke-width="0.508276"/>
+</g>
+<g opacity="0.47">
+<rect x="881.665" y="-6.42981" width="112.837" height="112.837" fill="black" fill-opacity="0.07"/>
+<rect x="881.919" y="-6.17567" width="112.329" height="112.329" stroke="black" stroke-opacity="0.1" stroke-width="0.508276"/>
+</g>
+<g opacity="0.47">
+<rect x="1219.16" y="221.278" width="112.837" height="113.854" fill="black" fill-opacity="0.07"/>
+<rect x="1219.41" y="221.532" width="112.329" height="113.346" stroke="black" stroke-opacity="0.1" stroke-width="0.508276"/>
+</g>
+<path d="M1219.16 95.2261L1219.16 119.623" stroke="url(#paint3_linear_2038_2031)" stroke-width="1.01655"/>
+<path d="M1231.36 107.425L1206.96 107.425" stroke="url(#paint4_linear_2038_2031)" stroke-width="1.01655"/>
+</g>
+<defs>
+<radialGradient id="paint0_radial_2038_2031" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(712.917 149.102) rotate(90) scale(1116.17 2421.98)">
+<stop stop-color="white"/>
+<stop offset="0.502683" stop-color="white" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="paint1_linear_2038_2031" x1="206.166" y1="177.056" x2="206.166" y2="152.659" gradientUnits="userSpaceOnUse">
+<stop stop-color="#C34124" stop-opacity="0"/>
+<stop offset="0.50284" stop-color="#F99A85"/>
+<stop offset="1" stop-color="#C34124" stop-opacity="0"/>
+</linearGradient>
+<linearGradient id="paint2_linear_2038_2031" x1="193.967" y1="164.858" x2="218.365" y2="164.858" gradientUnits="userSpaceOnUse">
+<stop stop-color="#C34124" stop-opacity="0"/>
+<stop offset="0.50284" stop-color="#F99A85"/>
+<stop offset="1" stop-color="#C34124" stop-opacity="0"/>
+</linearGradient>
+<linearGradient id="paint3_linear_2038_2031" x1="1219.16" y1="119.623" x2="1219.16" y2="95.2261" gradientUnits="userSpaceOnUse">
+<stop stop-opacity="0"/>
+<stop offset="0.50284"/>
+<stop offset="1" stop-opacity="0"/>
+</linearGradient>
+<linearGradient id="paint4_linear_2038_2031" x1="1206.96" y1="107.425" x2="1231.36" y2="107.425" gradientUnits="userSpaceOnUse">
+<stop stop-opacity="0"/>
+<stop offset="0.50284"/>
+<stop offset="1" stop-opacity="0"/>
+</linearGradient>
+</defs>
+</svg>

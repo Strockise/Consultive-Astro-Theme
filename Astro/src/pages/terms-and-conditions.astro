@@ -1,0 +1,9 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import TermsConditions from '../components/sections/legal/TermsConditions.astro';
+import { pageIds } from '../config/site';
+---
+
+<BaseLayout title="Terms and Conditions" description="The terms and conditions for using the Consultive website and services." pageId={pageIds.terms} footer="secondary">
+  <TermsConditions />
+</BaseLayout>

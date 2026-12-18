@@ -1,0 +1,23 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import AboutHero from '../components/sections/about/AboutHero.astro';
+import Partners from '../components/sections/about/Partners.astro';
+import CompanyStory from '../components/sections/about/CompanyStory.astro';
+import PurposeVision from '../components/sections/about/PurposeVision.astro';
+import Benefits from '../components/sections/about/Benefits.astro';
+import Team from '../components/sections/shared/Team.astro';
+import Awards from '../components/sections/about/Awards.astro';
+import Testimonials from '../components/sections/about/Testimonials.astro';
+import { pageIds } from '../config/site';
+---
+
+<BaseLayout title="About Us" description="Meet the Consultive team: our story, mission and vision, the people behind our work and the awards we have earned helping businesses grow." pageId={pageIds.about}>
+  <AboutHero />
+  <Partners />
+  <CompanyStory />
+  <PurposeVision />
+  <Benefits />
+  <Team />
+  <Awards />
+  <Testimonials />
+</BaseLayout>

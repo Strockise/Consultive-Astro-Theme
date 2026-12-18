@@ -1,0 +1,1207 @@
+[
+  {
+    "documentId": "shfekcuxyuacjtqrcvzplfth",
+    "title": "Financial Performance Improvement Strategy",
+    "slug": "financial-performance-improvement-strategy",
+    "projectName": "Zenith Decks",
+    "primaryTag": "Finance",
+    "secondaryTag": "Growth",
+    "year": "2024",
+    "category": "Branding",
+    "client": "Alicia Torres",
+    "location": "Remote / Global",
+    "overview": [
+      {
+        "type": "heading",
+        "level": 2,
+        "children": [
+          {
+            "type": "text",
+            "text": "Overview"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "This case study highlights how a mid-sized business transformed its financial performance through a structured, data-driven strategy. Facing inconsistent revenue growth, rising operational costs, and limited financial visibility, the company needed a clear roadmap to stabilize and scale its operations."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "children": [
+          {
+            "type": "text",
+            "text": "The Challenge"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "The client was struggling with multiple financial inefficiencies. Revenue streams were not fully optimized, expenses were increasing without proper tracking, and decision-making relied heavily on assumptions rather than accurate data. The lack of a clear financial strategy made it difficult to forecast growth, control costs, and maintain profitability."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "children": [
+          {
+            "type": "text",
+            "text": "Results"
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "format": "unordered",
+        "children": [
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Reduced operational costs through better expense management"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": " Increased revenue through optimized pricing and retention strategies"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": " Improved cash flow and financial stability"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": " Enhanced decision-making with real-time financial insights"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "conclusion": [
+      {
+        "type": "heading",
+        "level": 2,
+        "children": [
+          {
+            "type": "text",
+            "text": "Implementation & Conclusion"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Our team worked closely with the client to execute the strategy step by step. We aligned internal teams, introduced new financial tools, and provided ongoing consulting support to ensure smooth adoption. Regular review sessions were conducted to track progress, adjust strategies, and maintain momentum."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "This case study demonstrates how a well-structured Financial Performance Improvement Strategy can transform business outcomes. By combining data-driven insights with practical execution, the client was able to achieve sustainable growth, improve profitability, and build a stronger financial foundation for the future."
+          }
+        ]
+      }
+    ],
+    "thumbnailImage": {
+      "url": "/cms/case_study_thumbnail_1_6fcc6baa60.webp",
+      "alternativeText": "Discover Card Image",
+      "width": 894,
+      "height": 1080,
+      "formats": {
+        "thumbnail": {
+          "url": "/cms/thumbnail_case_study_thumbnail_1_6fcc6baa60.webp",
+          "width": 129,
+          "height": 156
+        },
+        "medium": {
+          "url": "/cms/medium_case_study_thumbnail_1_6fcc6baa60.webp",
+          "width": 621,
+          "height": 750
+        },
+        "large": {
+          "url": "/cms/large_case_study_thumbnail_1_6fcc6baa60.webp",
+          "width": 828,
+          "height": 1000
+        },
+        "small": {
+          "url": "/cms/small_case_study_thumbnail_1_6fcc6baa60.webp",
+          "width": 414,
+          "height": 500
+        }
+      }
+    },
+    "bannerImage": {
+      "url": "/cms/case_study_banner_image_1_9d159a12b4.webp",
+      "alternativeText": "Case Study Image",
+      "width": 2720,
+      "height": 1360,
+      "formats": {
+        "thumbnail": {
+          "url": "/cms/thumbnail_case_study_banner_image_1_9d159a12b4.webp",
+          "width": 245,
+          "height": 122
+        },
+        "medium": {
+          "url": "/cms/medium_case_study_banner_image_1_9d159a12b4.webp",
+          "width": 750,
+          "height": 375
+        },
+        "large": {
+          "url": "/cms/large_case_study_banner_image_1_9d159a12b4.webp",
+          "width": 1000,
+          "height": 500
+        },
+        "small": {
+          "url": "/cms/small_case_study_banner_image_1_9d159a12b4.webp",
+          "width": 500,
+          "height": 250
+        }
+      }
+    },
+    "galleryImages": [
+      {
+        "url": "/cms/case_study_image_7_0c117560a7.jpg",
+        "alternativeText": "Case Study Multi Image",
+        "width": 868,
+        "height": 640,
+        "formats": {
+          "thumbnail": {
+            "url": "/cms/thumbnail_case_study_image_7_0c117560a7.jpg",
+            "width": 212,
+            "height": 156
+          },
+          "medium": {
+            "url": "/cms/medium_case_study_image_7_0c117560a7.jpg",
+            "width": 750,
+            "height": 553
+          },
+          "small": {
+            "url": "/cms/small_case_study_image_7_0c117560a7.jpg",
+            "width": 500,
+            "height": 369
+          }
+        }
+      },
+      {
+        "url": "/cms/case_study_image_5_42a448055d.jpg",
+        "alternativeText": "Case Study Multi Image",
+        "width": 472,
+        "height": 310,
+        "formats": {
+          "thumbnail": {
+            "url": "/cms/thumbnail_case_study_image_5_42a448055d.jpg",
+            "width": 238,
+            "height": 156
+          }
+        }
+      },
+      {
+        "url": "/cms/case_study_image_4_e9f1a8d85a.jpg",
+        "alternativeText": "Case Study Multi Image",
+        "width": 472,
+        "height": 310,
+        "formats": {
+          "thumbnail": {
+            "url": "/cms/thumbnail_case_study_image_4_e9f1a8d85a.jpg",
+            "width": 238,
+            "height": 156
+          }
+        }
+      }
+    ]
+  },
+  {
+    "documentId": "nds3xb274qohlrihd0q5vo0u",
+    "title": "Global Market Expansion Strategy",
+    "slug": "global-market-expansion-strategy",
+    "projectName": "Zenith Decks",
+    "primaryTag": "Expansion",
+    "secondaryTag": "Strategy",
+    "year": "2024",
+    "category": "Branding",
+    "client": "Alicia Torres",
+    "location": "Remote / Global",
+    "overview": [
+      {
+        "type": "heading",
+        "level": 2,
+        "children": [
+          {
+            "type": "text",
+            "text": "Overview"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "This case study highlights how a mid-sized business transformed its financial performance through a structured, data-driven strategy. Facing inconsistent revenue growth, rising operational costs, and limited financial visibility, the company needed a clear roadmap to stabilize and scale its operations."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "children": [
+          {
+            "type": "text",
+            "text": "The Challenge"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "The client was struggling with multiple financial inefficiencies. Revenue streams were not fully optimized, expenses were increasing without proper tracking, and decision-making relied heavily on assumptions rather than accurate data. The lack of a clear financial strategy made it difficult to forecast growth, control costs, and maintain profitability."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "children": [
+          {
+            "type": "text",
+            "text": "Results"
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "format": "unordered",
+        "children": [
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Reduced operational costs through better expense management"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": " Increased revenue through optimized pricing and retention strategies"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": " Improved cash flow and financial stability"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": " Enhanced decision-making with real-time financial insights"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "conclusion": [
+      {
+        "type": "heading",
+        "level": 2,
+        "children": [
+          {
+            "type": "text",
+            "text": "Implementation & Conclusion"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Our team worked closely with the client to execute the strategy step by step. We aligned internal teams, introduced new financial tools, and provided ongoing consulting support to ensure smooth adoption. Regular review sessions were conducted to track progress, adjust strategies, and maintain momentum."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "This case study demonstrates how a well-structured Financial Performance Improvement Strategy can transform business outcomes. By combining data-driven insights with practical execution, the client was able to achieve sustainable growth, improve profitability, and build a stronger financial foundation for the future."
+          }
+        ]
+      }
+    ],
+    "thumbnailImage": {
+      "url": "/cms/case_study_thumbnail_2_b550b84ac7.webp",
+      "alternativeText": "Discover Card Image",
+      "width": 894,
+      "height": 1080,
+      "formats": {
+        "thumbnail": {
+          "url": "/cms/thumbnail_case_study_thumbnail_2_b550b84ac7.webp",
+          "width": 129,
+          "height": 156
+        },
+        "large": {
+          "url": "/cms/large_case_study_thumbnail_2_b550b84ac7.webp",
+          "width": 828,
+          "height": 1000
+        },
+        "medium": {
+          "url": "/cms/medium_case_study_thumbnail_2_b550b84ac7.webp",
+          "width": 621,
+          "height": 750
+        },
+        "small": {
+          "url": "/cms/small_case_study_thumbnail_2_b550b84ac7.webp",
+          "width": 414,
+          "height": 500
+        }
+      }
+    },
+    "bannerImage": {
+      "url": "/cms/case_study_banner_image_2_097d262009.webp",
+      "alternativeText": "Case Study Image",
+      "width": 2720,
+      "height": 1360,
+      "formats": {
+        "thumbnail": {
+          "url": "/cms/thumbnail_case_study_banner_image_2_097d262009.webp",
+          "width": 245,
+          "height": 122
+        },
+        "large": {
+          "url": "/cms/large_case_study_banner_image_2_097d262009.webp",
+          "width": 1000,
+          "height": 500
+        },
+        "medium": {
+          "url": "/cms/medium_case_study_banner_image_2_097d262009.webp",
+          "width": 750,
+          "height": 375
+        },
+        "small": {
+          "url": "/cms/small_case_study_banner_image_2_097d262009.webp",
+          "width": 500,
+          "height": 250
+        }
+      }
+    },
+    "galleryImages": [
+      {
+        "url": "/cms/case_study_image_7_0c117560a7.jpg",
+        "alternativeText": "Case Study Multi Image",
+        "width": 868,
+        "height": 640,
+        "formats": {
+          "thumbnail": {
+            "url": "/cms/thumbnail_case_study_image_7_0c117560a7.jpg",
+            "width": 212,
+            "height": 156
+          },
+          "medium": {
+            "url": "/cms/medium_case_study_image_7_0c117560a7.jpg",
+            "width": 750,
+            "height": 553
+          },
+          "small": {
+            "url": "/cms/small_case_study_image_7_0c117560a7.jpg",
+            "width": 500,
+            "height": 369
+          }
+        }
+      },
+      {
+        "url": "/cms/case_study_image_5_42a448055d.jpg",
+        "alternativeText": "Case Study Multi Image",
+        "width": 472,
+        "height": 310,
+        "formats": {
+          "thumbnail": {
+            "url": "/cms/thumbnail_case_study_image_5_42a448055d.jpg",
+            "width": 238,
+            "height": 156
+          }
+        }
+      },
+      {
+        "url": "/cms/case_study_image_4_e9f1a8d85a.jpg",
+        "alternativeText": "Case Study Multi Image",
+        "width": 472,
+        "height": 310,
+        "formats": {
+          "thumbnail": {
+            "url": "/cms/thumbnail_case_study_image_4_e9f1a8d85a.jpg",
+            "width": 238,
+            "height": 156
+          }
+        }
+      }
+    ]
+  },
+  {
+    "documentId": "qiwfv93qblzy64915wn3uax1",
+    "title": "Digital Process Optimization Solutions",
+    "slug": "digital-process-optimization-solutions",
+    "projectName": "Zenith Decks",
+    "primaryTag": "Automation",
+    "secondaryTag": "Efficiency",
+    "year": "2024",
+    "category": "Branding",
+    "client": "Alicia Torres",
+    "location": "Remote / Global",
+    "overview": [
+      {
+        "type": "heading",
+        "level": 2,
+        "children": [
+          {
+            "type": "text",
+            "text": "Overview"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "This case study highlights how a mid-sized business transformed its financial performance through a structured, data-driven strategy. Facing inconsistent revenue growth, rising operational costs, and limited financial visibility, the company needed a clear roadmap to stabilize and scale its operations."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "children": [
+          {
+            "type": "text",
+            "text": "The Challenge"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "The client was struggling with multiple financial inefficiencies. Revenue streams were not fully optimized, expenses were increasing without proper tracking, and decision-making relied heavily on assumptions rather than accurate data. The lack of a clear financial strategy made it difficult to forecast growth, control costs, and maintain profitability."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "children": [
+          {
+            "type": "text",
+            "text": "Results"
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "format": "unordered",
+        "children": [
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Reduced operational costs through better expense management"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": " Increased revenue through optimized pricing and retention strategies"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": " Improved cash flow and financial stability"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": " Enhanced decision-making with real-time financial insights"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "conclusion": [
+      {
+        "type": "heading",
+        "level": 2,
+        "children": [
+          {
+            "type": "text",
+            "text": "Implementation & Conclusion"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Our team worked closely with the client to execute the strategy step by step. We aligned internal teams, introduced new financial tools, and provided ongoing consulting support to ensure smooth adoption. Regular review sessions were conducted to track progress, adjust strategies, and maintain momentum."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "This case study demonstrates how a well-structured Financial Performance Improvement Strategy can transform business outcomes. By combining data-driven insights with practical execution, the client was able to achieve sustainable growth, improve profitability, and build a stronger financial foundation for the future."
+          }
+        ]
+      }
+    ],
+    "thumbnailImage": {
+      "url": "/cms/case_study_thumbnail_3_6a841d27cd.webp",
+      "alternativeText": "Discover Card Image",
+      "width": 894,
+      "height": 1080,
+      "formats": {
+        "thumbnail": {
+          "url": "/cms/thumbnail_case_study_thumbnail_3_6a841d27cd.webp",
+          "width": 129,
+          "height": 156
+        },
+        "large": {
+          "url": "/cms/large_case_study_thumbnail_3_6a841d27cd.webp",
+          "width": 828,
+          "height": 1000
+        },
+        "medium": {
+          "url": "/cms/medium_case_study_thumbnail_3_6a841d27cd.webp",
+          "width": 621,
+          "height": 750
+        },
+        "small": {
+          "url": "/cms/small_case_study_thumbnail_3_6a841d27cd.webp",
+          "width": 414,
+          "height": 500
+        }
+      }
+    },
+    "bannerImage": {
+      "url": "/cms/case_study_banner_image_3_98be51ca8e.webp",
+      "alternativeText": "Case Study Image",
+      "width": 2720,
+      "height": 1360,
+      "formats": {
+        "thumbnail": {
+          "url": "/cms/thumbnail_case_study_banner_image_3_98be51ca8e.webp",
+          "width": 245,
+          "height": 122
+        },
+        "medium": {
+          "url": "/cms/medium_case_study_banner_image_3_98be51ca8e.webp",
+          "width": 750,
+          "height": 375
+        },
+        "large": {
+          "url": "/cms/large_case_study_banner_image_3_98be51ca8e.webp",
+          "width": 1000,
+          "height": 500
+        },
+        "small": {
+          "url": "/cms/small_case_study_banner_image_3_98be51ca8e.webp",
+          "width": 500,
+          "height": 250
+        }
+      }
+    },
+    "galleryImages": [
+      {
+        "url": "/cms/case_study_image_7_0c117560a7.jpg",
+        "alternativeText": "Case Study Multi Image",
+        "width": 868,
+        "height": 640,
+        "formats": {
+          "thumbnail": {
+            "url": "/cms/thumbnail_case_study_image_7_0c117560a7.jpg",
+            "width": 212,
+            "height": 156
+          },
+          "medium": {
+            "url": "/cms/medium_case_study_image_7_0c117560a7.jpg",
+            "width": 750,
+            "height": 553
+          },
+          "small": {
+            "url": "/cms/small_case_study_image_7_0c117560a7.jpg",
+            "width": 500,
+            "height": 369
+          }
+        }
+      },
+      {
+        "url": "/cms/case_study_image_5_42a448055d.jpg",
+        "alternativeText": "Case Study Multi Image",
+        "width": 472,
+        "height": 310,
+        "formats": {
+          "thumbnail": {
+            "url": "/cms/thumbnail_case_study_image_5_42a448055d.jpg",
+            "width": 238,
+            "height": 156
+          }
+        }
+      },
+      {
+        "url": "/cms/case_study_image_4_e9f1a8d85a.jpg",
+        "alternativeText": "Case Study Multi Image",
+        "width": 472,
+        "height": 310,
+        "formats": {
+          "thumbnail": {
+            "url": "/cms/thumbnail_case_study_image_4_e9f1a8d85a.jpg",
+            "width": 238,
+            "height": 156
+          }
+        }
+      }
+    ]
+  },
+  {
+    "documentId": "gkmihtzk6jo2tei12ulv88r4",
+    "title": "Customer Experience Enhancement Initiatives",
+    "slug": "customer-experience-enhancement-initiatives",
+    "projectName": "Zenith Decks",
+    "primaryTag": "Engagement",
+    "secondaryTag": "Improvement",
+    "year": "2024",
+    "category": "Branding",
+    "client": "Alicia Torres",
+    "location": "Remote / Global",
+    "overview": [
+      {
+        "type": "heading",
+        "level": 2,
+        "children": [
+          {
+            "type": "text",
+            "text": "Overview"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "This case study highlights how a mid-sized business transformed its financial performance through a structured, data-driven strategy. Facing inconsistent revenue growth, rising operational costs, and limited financial visibility, the company needed a clear roadmap to stabilize and scale its operations."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "children": [
+          {
+            "type": "text",
+            "text": "The Challenge"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "The client was struggling with multiple financial inefficiencies. Revenue streams were not fully optimized, expenses were increasing without proper tracking, and decision-making relied heavily on assumptions rather than accurate data. The lack of a clear financial strategy made it difficult to forecast growth, control costs, and maintain profitability."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "children": [
+          {
+            "type": "text",
+            "text": "Results"
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "format": "unordered",
+        "children": [
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Reduced operational costs through better expense management"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": " Increased revenue through optimized pricing and retention strategies"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": " Improved cash flow and financial stability"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": " Enhanced decision-making with real-time financial insights"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "conclusion": [
+      {
+        "type": "heading",
+        "level": 2,
+        "children": [
+          {
+            "type": "text",
+            "text": "Implementation & Conclusion"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Our team worked closely with the client to execute the strategy step by step. We aligned internal teams, introduced new financial tools, and provided ongoing consulting support to ensure smooth adoption. Regular review sessions were conducted to track progress, adjust strategies, and maintain momentum."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "This case study demonstrates how a well-structured Financial Performance Improvement Strategy can transform business outcomes. By combining data-driven insights with practical execution, the client was able to achieve sustainable growth, improve profitability, and build a stronger financial foundation for the future."
+          }
+        ]
+      }
+    ],
+    "thumbnailImage": {
+      "url": "/cms/case_study_thumbnail_2_b550b84ac7.webp",
+      "alternativeText": "Discover Card Image",
+      "width": 894,
+      "height": 1080,
+      "formats": {
+        "thumbnail": {
+          "url": "/cms/thumbnail_case_study_thumbnail_2_b550b84ac7.webp",
+          "width": 129,
+          "height": 156
+        },
+        "large": {
+          "url": "/cms/large_case_study_thumbnail_2_b550b84ac7.webp",
+          "width": 828,
+          "height": 1000
+        },
+        "medium": {
+          "url": "/cms/medium_case_study_thumbnail_2_b550b84ac7.webp",
+          "width": 621,
+          "height": 750
+        },
+        "small": {
+          "url": "/cms/small_case_study_thumbnail_2_b550b84ac7.webp",
+          "width": 414,
+          "height": 500
+        }
+      }
+    },
+    "bannerImage": {
+      "url": "/cms/case_study_banner_image_4_bb1f07de92.webp",
+      "alternativeText": "Case Study Image",
+      "width": 2720,
+      "height": 1360,
+      "formats": {
+        "thumbnail": {
+          "url": "/cms/thumbnail_case_study_banner_image_4_bb1f07de92.webp",
+          "width": 245,
+          "height": 122
+        },
+        "large": {
+          "url": "/cms/large_case_study_banner_image_4_bb1f07de92.webp",
+          "width": 1000,
+          "height": 500
+        },
+        "medium": {
+          "url": "/cms/medium_case_study_banner_image_4_bb1f07de92.webp",
+          "width": 750,
+          "height": 375
+        },
+        "small": {
+          "url": "/cms/small_case_study_banner_image_4_bb1f07de92.webp",
+          "width": 500,
+          "height": 250
+        }
+      }
+    },
+    "galleryImages": [
+      {
+        "url": "/cms/case_study_image_7_0c117560a7.jpg",
+        "alternativeText": "Case Study Multi Image",
+        "width": 868,
+        "height": 640,
+        "formats": {
+          "thumbnail": {
+            "url": "/cms/thumbnail_case_study_image_7_0c117560a7.jpg",
+            "width": 212,
+            "height": 156
+          },
+          "medium": {
+            "url": "/cms/medium_case_study_image_7_0c117560a7.jpg",
+            "width": 750,
+            "height": 553
+          },
+          "small": {
+            "url": "/cms/small_case_study_image_7_0c117560a7.jpg",
+            "width": 500,
+            "height": 369
+          }
+        }
+      },
+      {
+        "url": "/cms/case_study_image_5_42a448055d.jpg",
+        "alternativeText": "Case Study Multi Image",
+        "width": 472,
+        "height": 310,
+        "formats": {
+          "thumbnail": {
+            "url": "/cms/thumbnail_case_study_image_5_42a448055d.jpg",
+            "width": 238,
+            "height": 156
+          }
+        }
+      },
+      {
+        "url": "/cms/case_study_image_4_e9f1a8d85a.jpg",
+        "alternativeText": "Case Study Multi Image",
+        "width": 472,
+        "height": 310,
+        "formats": {
+          "thumbnail": {
+            "url": "/cms/thumbnail_case_study_image_4_e9f1a8d85a.jpg",
+            "width": 238,
+            "height": 156
+          }
+        }
+      }
+    ]
+  },
+  {
+    "documentId": "k2t335iebefxeq6184vum6lk",
+    "title": "Sustainability in Supply Chain Management",
+    "slug": "sustainability-in-supply-chain-management",
+    "projectName": "Zenith Decks",
+    "primaryTag": "Finance",
+    "secondaryTag": "Growth",
+    "year": "2024",
+    "category": "Branding",
+    "client": "Alicia Torres",
+    "location": "Remote / Global",
+    "overview": [
+      {
+        "type": "heading",
+        "level": 2,
+        "children": [
+          {
+            "type": "text",
+            "text": "Overview"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "This case study highlights how a mid-sized business transformed its financial performance through a structured, data-driven strategy. Facing inconsistent revenue growth, rising operational costs, and limited financial visibility, the company needed a clear roadmap to stabilize and scale its operations."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "children": [
+          {
+            "type": "text",
+            "text": "The Challenge"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "The client was struggling with multiple financial inefficiencies. Revenue streams were not fully optimized, expenses were increasing without proper tracking, and decision-making relied heavily on assumptions rather than accurate data. The lack of a clear financial strategy made it difficult to forecast growth, control costs, and maintain profitability."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "children": [
+          {
+            "type": "text",
+            "text": "Results"
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "format": "unordered",
+        "children": [
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Reduced operational costs through better expense management"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": " Increased revenue through optimized pricing and retention strategies"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": " Improved cash flow and financial stability"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": " Enhanced decision-making with real-time financial insights"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "conclusion": [
+      {
+        "type": "heading",
+        "level": 2,
+        "children": [
+          {
+            "type": "text",
+            "text": "Implementation & Conclusion"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Our team worked closely with the client to execute the strategy step by step. We aligned internal teams, introduced new financial tools, and provided ongoing consulting support to ensure smooth adoption. Regular review sessions were conducted to track progress, adjust strategies, and maintain momentum."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "This case study demonstrates how a well-structured Financial Performance Improvement Strategy can transform business outcomes. By combining data-driven insights with practical execution, the client was able to achieve sustainable growth, improve profitability, and build a stronger financial foundation for the future."
+          }
+        ]
+      }
+    ],
+    "thumbnailImage": {
+      "url": "/cms/case_study_thumbnail_1_6fcc6baa60.webp",
+      "alternativeText": "Discover Card Image",
+      "width": 894,
+      "height": 1080,
+      "formats": {
+        "thumbnail": {
+          "url": "/cms/thumbnail_case_study_thumbnail_1_6fcc6baa60.webp",
+          "width": 129,
+          "height": 156
+        },
+        "medium": {
+          "url": "/cms/medium_case_study_thumbnail_1_6fcc6baa60.webp",
+          "width": 621,
+          "height": 750
+        },
+        "large": {
+          "url": "/cms/large_case_study_thumbnail_1_6fcc6baa60.webp",
+          "width": 828,
+          "height": 1000
+        },
+        "small": {
+          "url": "/cms/small_case_study_thumbnail_1_6fcc6baa60.webp",
+          "width": 414,
+          "height": 500
+        }
+      }
+    },
+    "bannerImage": {
+      "url": "/cms/case_study_banner_image_5_6f44ae2a05.webp",
+      "alternativeText": "Case Study Image",
+      "width": 2720,
+      "height": 1360,
+      "formats": {
+        "thumbnail": {
+          "url": "/cms/thumbnail_case_study_banner_image_5_6f44ae2a05.webp",
+          "width": 245,
+          "height": 122
+        },
+        "large": {
+          "url": "/cms/large_case_study_banner_image_5_6f44ae2a05.webp",
+          "width": 1000,
+          "height": 500
+        },
+        "medium": {
+          "url": "/cms/medium_case_study_banner_image_5_6f44ae2a05.webp",
+          "width": 750,
+          "height": 375
+        },
+        "small": {
+          "url": "/cms/small_case_study_banner_image_5_6f44ae2a05.webp",
+          "width": 500,
+          "height": 250
+        }
+      }
+    },
+    "galleryImages": [
+      {
+        "url": "/cms/case_study_image_7_0c117560a7.jpg",
+        "alternativeText": "Case Study Multi Image",
+        "width": 868,
+        "height": 640,
+        "formats": {
+          "thumbnail": {
+            "url": "/cms/thumbnail_case_study_image_7_0c117560a7.jpg",
+            "width": 212,
+            "height": 156
+          },
+          "medium": {
+            "url": "/cms/medium_case_study_image_7_0c117560a7.jpg",
+            "width": 750,
+            "height": 553
+          },
+          "small": {
+            "url": "/cms/small_case_study_image_7_0c117560a7.jpg",
+            "width": 500,
+            "height": 369
+          }
+        }
+      },
+      {
+        "url": "/cms/case_study_image_5_42a448055d.jpg",
+        "alternativeText": "Case Study Multi Image",
+        "width": 472,
+        "height": 310,
+        "formats": {
+          "thumbnail": {
+            "url": "/cms/thumbnail_case_study_image_5_42a448055d.jpg",
+            "width": 238,
+            "height": 156
+          }
+        }
+      },
+      {
+        "url": "/cms/case_study_image_4_e9f1a8d85a.jpg",
+        "alternativeText": "Case Study Multi Image",
+        "width": 472,
+        "height": 310,
+        "formats": {
+          "thumbnail": {
+            "url": "/cms/thumbnail_case_study_image_4_e9f1a8d85a.jpg",
+            "width": 238,
+            "height": 156
+          }
+        }
+      }
+    ]
+  }
+]

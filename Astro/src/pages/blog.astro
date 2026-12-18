@@ -1,0 +1,9 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import BlogList from '../components/cms/BlogList.astro';
+import { pageIds } from '../config/site';
+---
+
+<BaseLayout title="Blog" description="Insights on strategy, growth, finance and digital transformation from the Consultive team." pageId={pageIds.blog} footer="secondary">
+  <BlogList />
+</BaseLayout>

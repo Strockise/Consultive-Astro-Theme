@@ -1,0 +1,58 @@
+---
+/** Case study page: every published case study. */
+import { caseStudyUrl, getCaseStudies, srcset } from '../../lib/strapi';
+
+const studies = await getCaseStudies();
+---
+
+<section class="case-study-section">
+  <div class="section-gap">
+    <div class="w-layout-blockcontainer container-default w-container">
+      <div class="case-study-wrapper">
+        <div class="case-study-header-block">
+          <div class="section-header-block max-width-680-px">
+            <h1 class="heading-style-h1">Thinking that drives impact</h1>
+          </div>
+          <div class="case-study-summary-block">
+            <p class="body-text-large">Real projects, real challenges, and real results, crafted with clarity, creativity, and purpose.</p>
+          </div>
+        </div>
+        <div class="case-study-content-wrapper">
+          <div class="case-study-cms-wrapper w-dyn-list">
+            {studies.length ? (
+              <div role="list" class="case-study-cms-list w-dyn-items">
+                {studies.map((study) => {
+                  const href = caseStudyUrl(study);
+                  const image = study.bannerImage;
+                  const set = srcset(image);
+                  return (
+                    <div role="listitem" class="case-study-cms-item w-dyn-item">
+                      <div class="case-study-single-card">
+                        <a href={href} class="case-study-image-block w-inline-block">{image && <img src={image.url} loading="lazy" alt={image.alternativeText || 'Case Study Image'} sizes={set ? '(max-width: 767px) 100vw, (max-width: 991px) 728px, 940px' : undefined} srcset={set} class="case-study-image image-hover-scale">}</a>
+                        <div scroll-int="Text" class="case-study-content-block">
+                          <a aria-label="Case Study Link" href={href} class="case-study-link w-inline-block">
+                            <h2 class="case-study-title">{study.title}</h2>
+                          </a>
+                          <div class="case-study-tag-block">
+                            <div class="case-study-tag">
+                              <div class="body-text-sm text-color-white">{study.primaryTag}</div>
+                            </div>
+                            <div class="case-study-tag">
+                              <div class="body-text-sm text-color-white">{study.secondaryTag}</div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  );
+                })}
+              </div>
+            ) : (
+              <div class="w-dyn-empty"><div>No items found.</div></div>
+            )}
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

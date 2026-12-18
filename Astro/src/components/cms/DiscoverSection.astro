@@ -1,0 +1,105 @@
+---
+/** Three newest case studies (home page "Discover the Difference", case study pages "Read more here"). */
+import SliderControls from '../ui/SliderControls.astro';
+import { caseStudyUrl, getCaseStudies, srcset, type CaseStudy } from '../../lib/strapi';
+
+interface Props {
+  title?: string;
+}
+
+const { title = 'Discover the Difference' } = Astro.props;
+const studies = (await getCaseStudies()).slice(0, 3);
+const path = Astro.url.pathname.replace(/\/+$/, '');
+const link = (study: CaseStudy, base: string) => {
+  const href = caseStudyUrl(study);
+  const current = path === href;
+  return { href, 'aria-current': current ? ('page' as const) : undefined, class: current ? `${base} w--current` : base };
+};
+const img = (study: CaseStudy) => {
+  const image = study.thumbnailImage;
+  const set = srcset(image);
+  return { src: image?.url, alt: image?.alternativeText || 'Discover Card Image', srcset: set, sizes: set ? '100vw' : undefined };
+};
+---
+
+<section class="discover-section">
+  <div class="section-gap">
+    <div class="w-layout-blockcontainer container-default w-container">
+      <div class="discover-wrapper">
+        <div class="discover-header-block">
+          <div class="section-header-block">
+            <h2 class="heading-style-h2">{title}</h2>
+          </div>
+        </div>
+        <div class="discover-content-wrapper desktop">
+          <div class="discover-collection-list-wrapper w-dyn-list">
+            {studies.length ? (
+              <div scroll-int="Text" role="list" class="discover-collection-list w-dyn-items">
+                {studies.map((study) => (
+                  <div role="listitem" class="discover-collection-item w-dyn-item">
+                    <div class="discover-card">
+                      <div class="discover-card-image-block">
+                        <a {...link(study, 'discover-image-link w-inline-block')}><img loading="lazy" {...img(study)} class="discover-card-image image-hover-scale"></a>
+                      </div>
+                      <div class="discover-content-block">
+                        <a {...link(study, 'discover-title-link w-inline-block')}>
+                          <div class="discover-card-title">{study.title}</div>
+                        </a>
+                        <div class="discover-card-tag-block">
+                          <div class="discover-card-tag">
+                            <div class="body-text-sm text-color-white">{study.primaryTag}</div>
+                          </div>
+                          <div class="discover-card-tag">
+                            <div class="body-text-sm text-color-white">{study.secondaryTag}</div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            ) : (
+              <div class="w-dyn-empty"><div>No items found.</div></div>
+            )}
+          </div>
+        </div>
+        <div class="discover-content-wrapper mobile">
+          <div data-delay="4000" data-animation="slide" class="mobile-slider-block w-slider" data-autoplay="false" data-easing="ease" data-hide-arrows="false" data-disable-swipe="false" data-autoplay-limit="0" data-nav-spacing="3" data-duration="500" data-infinite="true">
+            <div class="mobile-slider-mask w-slider-mask">
+              {studies.map((study, i) => (
+                <div class="mobile-slider w-slide">
+                  <div class="discover-collection-list-wrapper w-dyn-list">
+                    <div role="list" class="discover-collection-list w-dyn-items">
+                      <div role="listitem" class="discover-collection-item w-dyn-item">
+                        <div class="discover-card">
+                          <div class="discover-card-image-block">
+                            <a {...link(study, 'discover-image-link w-inline-block')}><img loading="lazy" {...img(study)} class="discover-card-image image-hover-scale"></a>
+                          </div>
+                          <div class="discover-content-block">
+                            <a {...link(study, 'discover-title-link w-inline-block')}>
+                              <h3 class:list={['heading-style-h3', { 'text-color-white': i > 0 }]}>{study.title}</h3>
+                            </a>
+                            <div class="discover-card-tag-block">
+                              <div class="discover-card-tag">
+                                <div class="body-text-sm text-color-white">{study.primaryTag}</div>
+                              </div>
+                              <div class="discover-card-tag">
+                                <div class="body-text-sm text-color-white">{study.secondaryTag}</div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              ))}
+            </div>
+            <SliderControls />
+          </div>
+        </div>
+      </div>
+      <div class="discover-overlay"></div>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,33 @@
+---
+import { mainNav, isCurrent } from '../config/site';
+
+const path = Astro.url.pathname;
+const current = (href: string) => isCurrent(path, href);
+---
+
+<div data-animation="default" class="navbar w-nav" data-easing2="ease" data-wf-component-id="085b07ff-9d82-ba8f-5e40-628d4375cb24" data-easing="ease" data-wf-variant-state="base" data-collapse="medium" role="banner" data-duration="400">
+  <div class="container-default w-container">
+    <div class="navigation-wrapper">
+      <a href="/" aria-current={current('/') ? 'page' : undefined} class:list={['nav-brand-logo-wrap w-nav-brand', { 'w--current': current('/') }]}><img loading="lazy" src="/images/Brand-Logo.svg" alt="Brand Logo" class="brand-logo"></a>
+      <nav role="navigation" class="navigation-menu-wrapper w-nav-menu">
+        <div class="navigation-menu-block">
+          <div class="navigation-menu-item">
+            {mainNav.map((item) => (
+              <a href={item.href} aria-current={current(item.href) ? 'page' : undefined} class:list={['nav-link w-inline-block', { 'w--current': current(item.href) }]}>
+                <div class="nav-text">{item.label}</div>
+                <div class="nav-line"></div>
+              </a>
+            ))}
+          </div>
+        </div>
+      </nav>
+      <div class="nav-menu w-nav-button" aria-label="Menu">
+        <div class="code-embed w-embed"><svg width="100%" height="100%" viewBox="0 0 39 29" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M2 1.53516H30.5185" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"></path>
+            <path d="M2 14.5H37" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"></path>
+            <path d="M2 27.4609H30.5185" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"></path>
+          </svg></div>
+      </div>
+    </div>
+  </div>
+</div>

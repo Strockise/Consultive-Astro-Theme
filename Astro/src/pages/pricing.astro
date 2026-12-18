@@ -1,0 +1,13 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PricingPlans from '../components/sections/pricing/PricingPlans.astro';
+import PlanComparison from '../components/sections/pricing/PlanComparison.astro';
+import Faq from '../components/sections/shared/Faq.astro';
+import { pageIds } from '../config/site';
+---
+
+<BaseLayout title="Pricing" description="Simple, transparent consulting plans. Compare monthly and yearly pricing and every feature included in each Consultive plan." pageId={pageIds.pricing}>
+  <PricingPlans />
+  <PlanComparison />
+  <Faq />
+</BaseLayout>

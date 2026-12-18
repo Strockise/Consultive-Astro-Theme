@@ -1,0 +1,13 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import ServiceHero from '../components/sections/service/ServiceHero.astro';
+import Services from '../components/sections/service/Services.astro';
+import KeyFeatures from '../components/sections/service/KeyFeatures.astro';
+import { pageIds } from '../config/site';
+---
+
+<BaseLayout title="Service" description="Consulting services from Consultive: strategy, operations, finance and growth programs built around measurable results for your business." pageId={pageIds.service}>
+  <ServiceHero />
+  <Services />
+  <KeyFeatures />
+</BaseLayout>

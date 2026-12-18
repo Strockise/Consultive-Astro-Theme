@@ -1,0 +1,13 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import CaseStudyList from '../components/cms/CaseStudyList.astro';
+import Team from '../components/sections/shared/Team.astro';
+import Cta from '../components/sections/shared/Cta.astro';
+import { pageIds } from '../config/site';
+---
+
+<BaseLayout title="Case Study" description="Real projects, real challenges and real results: case studies from Consultive's consulting work." pageId={pageIds.caseStudies} footer="secondary">
+  <CaseStudyList />
+  <Team />
+  <Cta />
+</BaseLayout>

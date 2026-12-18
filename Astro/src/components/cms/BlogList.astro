@@ -1,0 +1,49 @@
+---
+/** Blog page: every published post (grid on desktop, one card per slide on mobile). */
+import BlogCard from './BlogCard.astro';
+import SliderControls from '../ui/SliderControls.astro';
+import { getBlogPosts } from '../../lib/strapi';
+
+const posts = await getBlogPosts();
+---
+
+<section class="blog-section">
+  <div class="section-blog-gap">
+    <div class="w-layout-blockcontainer container-default w-container">
+      <div class="blog-wrapper">
+        <div class="blog-header-block">
+          <div class="section-header-block">
+            <h1 class="heading-style-h1">Stay updated with our latest news </h1>
+          </div>
+        </div>
+        <div class="blog-content-block desktop">
+          <div class="blog-collection-list-wrapper w-dyn-list">
+            {posts.length ? (
+              <div role="list" class="blog-collection-list w-dyn-items">
+                {posts.map((post) => <BlogCard post={post} labelled />)}
+              </div>
+            ) : (
+              <div class="w-dyn-empty"><div>No items found.</div></div>
+            )}
+          </div>
+        </div>
+        <div class="blog-content-wrapper mobile">
+          <div data-delay="4000" data-animation="slide" class="mobile-slider-block w-slider" data-autoplay="false" data-easing="ease" data-hide-arrows="false" data-disable-swipe="false" data-autoplay-limit="0" data-nav-spacing="3" data-duration="500" data-infinite="true">
+            <div class="mobile-slider-mask w-slider-mask">
+              {posts.map((post) => (
+                <div class="mobile-slider w-slide">
+                  <div class="blog-collection-list-wrapper w-dyn-list">
+                    <div role="list" class="blog-collection-list w-dyn-items">
+                      <BlogCard post={post} hoverScale={false} labelled />
+                    </div>
+                  </div>
+                </div>
+              ))}
+            </div>
+            <SliderControls />
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

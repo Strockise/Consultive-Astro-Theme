@@ -1,0 +1,30 @@
+---
+import { blogUrl, formatDate, srcset, type BlogPost } from '../../lib/strapi';
+
+interface Props {
+  post: BlogPost;
+  /** Zoom the image on hover (desktop grids; the mobile sliders do not). */
+  hoverScale?: boolean;
+  /** The blog page labels the title link for screen readers. */
+  labelled?: boolean;
+}
+
+const { post, hoverScale = true, labelled = false } = Astro.props;
+const href = blogUrl(post);
+const image = post.thumbnailImage;
+const set = srcset(image);
+const current = Astro.url.pathname.replace(/\/+$/, '') === href;
+const currentAttrs = current ? { 'aria-current': 'page' as const } : {};
+---
+
+<div role="listitem" class="blog-collection-item w-dyn-item">
+  <div class="blog-card">
+    <a href={href} {...currentAttrs} class:list={['blog-image-block w-inline-block', { 'w--current': current }]}>{image && <img loading="lazy" src={image.url} alt={image.alternativeText || 'Blog Image'} sizes={set ? '100vw' : undefined} srcset={set} class:list={['blog-image', { 'image-hover-scale': hoverScale }]}>}</a>
+    <div class="blog-card-details">
+      <a aria-label={labelled ? 'Blog Title Link' : undefined} href={href} {...currentAttrs} class:list={['blog-title-link w-inline-block', { 'w--current': current }]}>
+        <div class="blog-title">{post.title}</div>
+      </a>
+      <div class="blog-card-date">{formatDate(post.publishedDate)}</div>
+    </div>
+  </div>
+</div>

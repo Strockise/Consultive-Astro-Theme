@@ -1,0 +1,18 @@
+{
+  "kind": "collectionType",
+  "collectionName": "authors",
+  "info": {
+    "singularName": "author",
+    "pluralName": "authors",
+    "displayName": "Author",
+    "description": "Blog post authors: the name and avatar shown on each post."
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "attributes": {
+    "name": { "type": "string", "required": true },
+    "avatar": { "type": "media", "multiple": false, "allowedTypes": ["images"] },
+    "blogPosts": { "type": "relation", "relation": "oneToMany", "target": "api::blog-post.blog-post", "mappedBy": "author" }
+  }
+}

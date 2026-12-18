@@ -1,0 +1,26 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { pageIds } from '../config/site';
+---
+
+<BaseLayout title="Not Found" description="The page you are looking for does not exist or may have been moved." pageId={pageIds.notFound} footer="secondary" bare noindex>
+  <div class="utility-page-wrap">
+    <div class="utility-page-content">
+      <div class="utility-page-content-block">
+        <div class="utility-image-block"><img src="/images/Utility-Image.png" alt="Utility Image" sizes="100vw" srcset="/images/Utility-Image-p-500.png 500w, /images/Utility-Image-p-800.png 800w, /images/Utility-Image.png 842w" class="utility-image"></div>
+        <div class="utility-page-content-wrap">
+          <h1 class="utility-page-title">Page Not Found</h1>
+          <div class="utility-page-text-block">
+            <div class="body-text-base">The page you’re looking for doesn’t exist or may have been moved.</div>
+          </div>
+          <a data-wf--primary-button--variant="variant-1" data-wf-component-id="6dd10875-497d-267f-08f1-3e1f1bac04d3" data-wf-variant-state="base" href="/" class="primary-button w-inline-block">
+            <div class="button-text-block">
+              <div class="button-text">Go To Home</div>
+              <div class="button-text">Go To Home</div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</BaseLayout>

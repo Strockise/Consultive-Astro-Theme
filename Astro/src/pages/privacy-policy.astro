@@ -1,0 +1,9 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PrivacyPolicy from '../components/sections/legal/PrivacyPolicy.astro';
+import { pageIds } from '../config/site';
+---
+
+<BaseLayout title="Privacy Policy" description="How Consultive collects, uses and protects your personal information." pageId={pageIds.privacy} footer="secondary">
+  <PrivacyPolicy />
+</BaseLayout>

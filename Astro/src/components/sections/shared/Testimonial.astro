@@ -1,0 +1,72 @@
+---
+interface Props {
+  /** Wrapper class: the home page uses "testimonial-bg-color", the contact page "section-gap". */
+  gapClass?: string;
+}
+const { gapClass = "testimonial-bg-color" } = Astro.props;
+---
+
+<section class="testimonial-section">
+  <div class={gapClass}>
+    <div class="w-layout-blockcontainer container-default w-container">
+      <div class="testimonial-wrapper">
+        <div class="testimonial-header-blcok">
+          <div class="section-header-block">
+            <h2 class="heading-style-h2">People really dig it</h2>
+          </div>
+        </div>
+        <div class="testimonial-content-wrapper">
+          <div scroll-int="Text" class="testimonial-grid">
+            <div class="testimonial-content-card is-01">
+              <div class="testimonial-content-wrap">
+                <div class="testimonial-avatar-block">
+                  <div class="testimonial-avatar-wrap">
+                    <div class="testimonial-avatar-image-block"><img loading="lazy" src="/images/consultive-testimonial-avatar.webp" alt="Testimonial Avatar Image" class="testimonial-avatar-image"></div>
+                    <div class="testimonial-avatar-name">Sophia</div>
+                  </div>
+                  <div class="testimonial-star-icon-block">
+                    <div class="testimonial-star-rate">5.0</div>
+                    <div class="testimonial-star w-embed"><svg width="14" height="14" viewbox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12.8127 6.28072L10.3518 8.40424L11.1016 11.5799C11.1429 11.7523 11.1323 11.9331 11.0709 12.0995C11.0096 12.2658 10.9004 12.4102 10.757 12.5145C10.6136 12.6188 10.4426 12.6783 10.2654 12.6854C10.0883 12.6925 9.91298 12.6469 9.76171 12.5545L7 10.8548L4.23664 12.5545C4.08539 12.6464 3.91032 12.6915 3.73348 12.6841C3.55664 12.6768 3.38593 12.6172 3.24286 12.513C3.09978 12.4089 2.99073 12.2647 2.92944 12.0986C2.86816 11.9326 2.85737 11.7521 2.89843 11.5799L3.65093 8.40424L1.19 6.28072C1.05617 6.16507 0.959393 6.01255 0.911737 5.84221C0.864081 5.67188 0.867663 5.49128 0.922036 5.32297C0.976409 5.15465 1.07916 5.00609 1.21747 4.89583C1.35577 4.78557 1.52349 4.7185 1.69968 4.70299L4.92625 4.44268L6.17093 1.43049C6.23831 1.26633 6.35297 1.12591 6.50035 1.02708C6.64774 0.928256 6.82118 0.875488 6.99863 0.875488C7.17608 0.875488 7.34952 0.928256 7.4969 1.02708C7.64429 1.12591 7.75895 1.26633 7.82632 1.43049L9.07046 4.44268L12.297 4.70299C12.4736 4.71792 12.6418 4.78462 12.7806 4.89473C12.9194 5.00484 13.0226 5.15346 13.0773 5.32197C13.132 5.49049 13.1358 5.6714 13.0882 5.84205C13.0405 6.01269 12.9436 6.16548 12.8094 6.28127L12.8127 6.28072Z" fill="#151515"></path>
+                      </svg></div>
+                  </div>
+                </div>
+                <div class="testimonial-details">
+                  <div class="testimonial-card-title">Such a comfortable stay!</div>
+                  <p class="testimonial-text">Such a comfortable stay! The beds were great, the apartment was quiet, and the host made check-in super easy. With a 100% response <span class="text-color-gray">rate, communication was smooth and stress-free. Can’t wait to return again soon!</span></p>
+                </div>
+              </div>
+              <div class="testimonial-card-date-block">
+                <div class="testimonial-card-title">Nov 02, 2025</div>
+              </div>
+            </div>
+            <div class="testimonial-image-block"><img sizes="(max-width: 479px) 100vw, (max-width: 767px) 47vw, (max-width: 991px) 48vw, (max-width: 1439px) 32vw, 441px" srcset="/images/ebe993b6d1801bd00fffa4f43a076f47_Testimonial-Image-p-500.webp 500w, /images/ebe993b6d1801bd00fffa4f43a076f47_Testimonial-Image-p-800.webp 800w, /images/Testimonial-Image.webp 875w" alt="Testimonial Image" src="/images/Testimonial-Image.webp" loading="lazy" class="testimonial-image image-hover-scale"></div>
+            <div class="testimonial-content-card is-02">
+              <div class="testimonial-content-wrap">
+                <div class="testimonial-avatar-block">
+                  <div class="testimonial-avatar-wrap">
+                    <div class="testimonial-avatar-image-block"><img loading="lazy" src="/images/avatar-2.svg" alt="Testimonial Avatar Image" class="testimonial-avatar-image"></div>
+                    <div class="testimonial-avatar-name">David</div>
+                  </div>
+                  <div class="testimonial-star-icon-block">
+                    <div class="testimonial-star-rate">5.0</div>
+                    <div class="testimonial-star w-embed"><svg width="14" height="14" viewbox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12.8127 6.28072L10.3518 8.40424L11.1016 11.5799C11.1429 11.7523 11.1323 11.9331 11.0709 12.0995C11.0096 12.2658 10.9004 12.4102 10.757 12.5145C10.6136 12.6188 10.4426 12.6783 10.2654 12.6854C10.0883 12.6925 9.91298 12.6469 9.76171 12.5545L7 10.8548L4.23664 12.5545C4.08539 12.6464 3.91032 12.6915 3.73348 12.6841C3.55664 12.6768 3.38593 12.6172 3.24286 12.513C3.09978 12.4089 2.99073 12.2647 2.92944 12.0986C2.86816 11.9326 2.85737 11.7521 2.89843 11.5799L3.65093 8.40424L1.19 6.28072C1.05617 6.16507 0.959393 6.01255 0.911737 5.84221C0.864081 5.67188 0.867663 5.49128 0.922036 5.32297C0.976409 5.15465 1.07916 5.00609 1.21747 4.89583C1.35577 4.78557 1.52349 4.7185 1.69968 4.70299L4.92625 4.44268L6.17093 1.43049C6.23831 1.26633 6.35297 1.12591 6.50035 1.02708C6.64774 0.928256 6.82118 0.875488 6.99863 0.875488C7.17608 0.875488 7.34952 0.928256 7.4969 1.02708C7.64429 1.12591 7.75895 1.26633 7.82632 1.43049L9.07046 4.44268L12.297 4.70299C12.4736 4.71792 12.6418 4.78462 12.7806 4.89473C12.9194 5.00484 13.0226 5.15346 13.0773 5.32197C13.132 5.49049 13.1358 5.6714 13.0882 5.84205C13.0405 6.01269 12.9436 6.16548 12.8094 6.28127L12.8127 6.28072Z" fill="#151515"></path>
+                      </svg></div>
+                  </div>
+                </div>
+                <div class="testimonial-details">
+                  <div class="testimonial-card-title">Outstanding guidance and results</div>
+                  <p class="testimonial-text">Working with Apex completely changed how we approach our business strategy. Their team understood our challenges, <span class="text-color-gray">offered clear direction, and helped us achieve measurable growth in just a few months.</span></p>
+                </div>
+              </div>
+              <div class="testimonial-card-date-block">
+                <div class="testimonial-card-title">Nov 04, 2025</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,13 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Contact from '../components/sections/contact/Contact.astro';
+import Testimonial from '../components/sections/shared/Testimonial.astro';
+import Faq from '../components/sections/shared/Faq.astro';
+import { pageIds } from '../config/site';
+---
+
+<BaseLayout title="Contact Us" description="Get in touch with Consultive. Tell us about your business and we will help you find the right strategy for growth." pageId={pageIds.contact}>
+  <Contact />
+  <Testimonial gapClass="section-gap" />
+  <Faq />
+</BaseLayout>

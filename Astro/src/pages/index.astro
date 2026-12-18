@@ -1,0 +1,27 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Hero from '../components/sections/home/Hero.astro';
+import About from '../components/sections/home/About.astro';
+import Services from '../components/sections/home/Services.astro';
+import DiscoverSection from '../components/cms/DiscoverSection.astro';
+import WhyChooseUs from '../components/sections/home/WhyChooseUs.astro';
+import Pricing from '../components/sections/home/Pricing.astro';
+import Cta from '../components/sections/shared/Cta.astro';
+import Testimonial from '../components/sections/shared/Testimonial.astro';
+import Faq from '../components/sections/shared/Faq.astro';
+import BlogSection from '../components/cms/BlogSection.astro';
+import { pageIds, site } from '../config/site';
+---
+
+<BaseLayout pageId={pageIds.home} jsonLd={{ '@context': 'https://schema.org', '@type': 'Organization', name: site.name, url: Astro.site?.href, email: site.email }}>
+  <Hero />
+  <About />
+  <Services />
+  <DiscoverSection />
+  <WhyChooseUs />
+  <Pricing />
+  <Cta />
+  <Testimonial />
+  <Faq />
+  <BlogSection />
+</BaseLayout>

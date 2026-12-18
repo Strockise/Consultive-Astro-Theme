@@ -1,0 +1,29 @@
+{
+  "kind": "collectionType",
+  "collectionName": "case_studies",
+  "info": {
+    "singularName": "case-study",
+    "pluralName": "case-studies",
+    "displayName": "Case Study",
+    "description": "Projects for the case study page, the home page discover section and /case-study/[slug]."
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "title": { "type": "string", "required": true },
+    "slug": { "type": "uid", "targetField": "title", "required": true },
+    "projectName": { "type": "string", "required": true },
+    "primaryTag": { "type": "string" },
+    "secondaryTag": { "type": "string" },
+    "year": { "type": "string" },
+    "category": { "type": "string" },
+    "client": { "type": "string" },
+    "location": { "type": "string" },
+    "thumbnailImage": { "type": "media", "multiple": false, "allowedTypes": ["images"] },
+    "bannerImage": { "type": "media", "multiple": false, "allowedTypes": ["images"] },
+    "overview": { "type": "blocks" },
+    "galleryImages": { "type": "media", "multiple": true, "allowedTypes": ["images"] },
+    "conclusion": { "type": "blocks" }
+  }
+}
